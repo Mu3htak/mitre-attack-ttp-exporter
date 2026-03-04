@@ -31,7 +31,7 @@ The script pulls data directly from the official MITRE ATT&CK dataset.
 
 Clone the repository:
 ```
-git clone https://github.com/YOURUSERNAME/mitre-apt-ttp-extractor.git
+git clone https://github.com/Mu3htak/mitre-attack-ttp-exporter.git
 cd mitre-apt-ttp-extractor
 ```
 Install dependencies:
